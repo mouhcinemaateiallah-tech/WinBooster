@@ -37,7 +37,6 @@ Many tweaks on the internet do almost nothing. Here each one has an honest label
 - **Drivers:** updates from Windows Update, problem devices, old leftovers, backups
 - **Privacy and debloat:** telemetry, ads, Copilot and Recall, preinstalled apps
 - **Cleaner, repairs, startup and services**, and a history of changes with undo
-- **Cooler LCD:** your own readings on a DeepCool Mystique screen
 
 ![Installing and updating apps](images/apps.png)
 
