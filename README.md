@@ -138,7 +138,7 @@ Jump to: [Games](#games) · [Benchmark and tests](#benchmark-and-tests) · [Wind
 | No tips or ads on the lock screen | The lock screen shows only your picture and the time. | Small effect |
 | No "finish setting up" screen | Windows doesn't ask you to finish setting up your PC after an update. | Small effect |
 
-**Windows look** (19)
+**Windows UI** (19)
 
 | Tweak | What it does | Effect |
 | --- | --- | --- |
@@ -201,7 +201,7 @@ AMD and Intel graphics cards show sensors only. Tune them in the maker's own app
 - **Developer** (22): VS Code, Visual Studio 2022 Community, Git, GitHub Desktop, Node.js LTS, Python 3.13, Docker Desktop, IntelliJ IDEA Community, Postman, Notepad++, Windows Terminal, PowerShell 7, Unity Hub, Godot Engine, Neovim, Oh My Posh, Sublime Text, Cursor, .NET SDK 9, Ollama, LM Studio, FFmpeg
 - **Utilities** (28): PowerToys, Everything, WizTree, Rufus, Ventoy, System Informer, Autoruns, Process Explorer, Flow Launcher, AutoHotkey, Rainmeter, qBittorrent, Revo Uninstaller, BCUninstaller, UniGetUI, BleachBit, StartAllBack, Windhawk, ExplorerPatcher, 7-Zip, NanaZip, WinRAR, PeaZip, Ditto, QuickLook, TranslucentTB, LocalSend, O&O ShutUp10++
 - **Security** (14): Malwarebytes, AdwCleaner, ESET NOD32, Bitwarden, KeePassXC, 1Password, Proton Pass, Proton VPN, Cloudflare WARP, Mullvad VPN, NordVPN, AdGuard, VeraCrypt, Portmaster
-- **Documents** (13): LibreOffice, ONLYOFFICE, WPS Office, Adobe Acrobat Reader, SumatraPDF, PDF24 Creator, Notion, Obsidian, Evernote, Joplin, Zotero, calibre, Anki
+- **Office** (13): LibreOffice, ONLYOFFICE, WPS Office, Adobe Acrobat Reader, SumatraPDF, PDF24 Creator, Notion, Obsidian, Evernote, Joplin, Zotero, calibre, Anki
 - **Network** (13): AnyDesk, TeamViewer, Tailscale, PuTTY, WinSCP, Advanced IP Scanner, Wireshark, Speedtest by Ookla, Google Drive, Dropbox, iCloud, MEGA, Proton Drive
 - **Runtimes** (11): Visual C++ All-in-One, Visual C++ 2015-2022 (x64), Visual C++ 2015-2022 (x86), .NET Desktop Runtime 10, .NET Desktop Runtime 9, .NET Desktop Runtime 8, DirectX End-User Runtime, XNA Framework 4.0, Java 21 (Temurin), Java 8 (Temurin), WebView2 Runtime
 
