@@ -6,6 +6,8 @@ WinBooster Pro is a free Windows app for people who play games. It watches a gam
 
 Take **WinBooster-Setup** to install it, or **WinBooster-Portable** to unzip and run it. Windows 10 (1809 or newer) or Windows 11, 64-bit. Nothing else to install.
 
+WinBooster is free. If it helps you, you can [support it](#support-winbooster).
+
 ## See what a stutter really was
 
 ![Result of one game: frames per second, stutters, and what each app cost](images/game-watch.png)
@@ -70,9 +72,19 @@ No account, no ads, and nothing about you or your PC is sent to us. The app only
 
 [Open an issue](https://github.com/mouhcinemaateiallah-tech/WinBooster/issues) and say which Windows version, processor and graphics card you have.
 
-## Support
+## Support WinBooster
 
-WinBooster is free and has no ads. If it helped you, you can [leave a tip on Ko-fi](https://ko-fi.com/mouhcinema). Telling a friend or reporting a bug helps too.
+WinBooster is made by one person. Every feature is free, there are no ads, and a tip doesn't unlock anything. If it fixed a stutter or saved you some time, a tip helps me keep improving it.
+
+<a href="https://ko-fi.com/mouhcinema"><img src="images/support.png" width="240" alt="Leave a tip on Ko-fi"></a>
+
+You choose the amount, and you pay on Ko-fi's page.
+
+No money to spare? These help just as much:
+
+- **Star this page** so more people find it.
+- **Tell a friend** whose games stutter.
+- [**Report a problem or share an idea**](https://github.com/mouhcinemaateiallah-tech/WinBooster/issues), with your Windows version, processor and graphics card.
 
 ## Licence
 
