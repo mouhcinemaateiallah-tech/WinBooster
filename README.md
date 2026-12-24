@@ -45,7 +45,7 @@ Many tweaks on the internet do almost nothing. Here each one has an honest label
 **Windows may warn you on the first start.** The app isn't code-signed yet, so SmartScreen can say "Windows protected your PC". Click *More info*, then *Run anyway*. To check your download first, compare it with `SHA256SUMS.txt` on the release page:
 
 ```powershell
-Get-FileHash .\WinBooster-Setup-1.13.0.exe
+Get-FileHash .\WinBooster-Setup-1.13.1.exe
 ```
 
 **Online games and anti-cheat.** WinBooster never changes a game or its memory. Games where it finds an anti-cheat are not recorded unless you choose it; only your other apps are handled. No tool can promise what an anti-cheat will do, so for a very strict game, exit WinBooster first.
@@ -69,6 +69,10 @@ No account, no ads, and nothing about you or your PC is sent to us. The app only
 ## Problems and ideas
 
 [Open an issue](https://github.com/mouhcinemaateiallah-tech/WinBooster/issues) and say which Windows version, processor and graphics card you have.
+
+## Support
+
+WinBooster is free and has no ads. If it helped you, you can [leave a tip on Ko-fi](https://ko-fi.com/mouhcinema). Telling a friend or reporting a bug helps too.
 
 ## Licence
 
